@@ -140,7 +140,7 @@ def delete_expense(item: str) -> str:
                 return "Delete cancelled"
             expenses.remove(entry)
             save_expenses()
-            return f"Deleted: {item}"
+            return f"Deleted : {item}"
     return f"No expense found named : {item}"
 
 
