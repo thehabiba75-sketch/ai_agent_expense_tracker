@@ -141,7 +141,7 @@ def delete_expense(item: str) -> str:
             expenses.remove(entry)
             save_expenses()
             return f"Deleted: {item}"
-    return f"No expense found named {item}"
+    return f"No expense found named : {item}"
 
 
 @tool
